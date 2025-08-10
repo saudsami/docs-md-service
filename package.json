@@ -1,0 +1,42 @@
+{
+  "name": "docs-md-service",
+  "version": "1.0.0",
+  "description": "Dynamic markdown documentation service that mirrors docs.agora.io",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "redis": "^4.6.0",
+    "turndown": "^7.1.2",
+    "cheerio": "^1.0.0-rc.12",
+    "node-html-markdown": "^1.3.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/turndown": "^5.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0"
+  },
+  "keywords": [
+    "documentation",
+    "markdown",
+    "docs",
+    "agora",
+    "converter",
+    "proxy"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT"
+}
